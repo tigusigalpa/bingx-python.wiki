@@ -21,7 +21,7 @@ To build a solid foundation, it is important to understand the core concepts of 
 
 For more experienced developers, the following pages cover advanced topics and features:
 
-*   **[Coin-M Futures](https://github.com/tigusigalpa/bingx-python/wiki/Coin-M-Futures):** Dive into the world of crypto-margined perpetual futures and learn how to trade them using the SDK.
+*   **[Coin-M Futures](https://github.com/tigusigalpa/bingx-python/wiki/Coin‐M-Futures):** Dive into the world of crypto-margined perpetual futures and learn how to trade them using the SDK.
 *   **[WebSockets](https://github.com/tigusigalpa/bingx-python/wiki/WebSockets):** Learn how to use WebSockets to receive real-time market and account data for your trading strategies.
 
 ## Contributing
